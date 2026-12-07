@@ -12,3 +12,5 @@ Previews only (free to build): elephant delivered instead of sock; hand dryer �
 revolving door → 1985 teen dad; washing machine → sock heaven; printer prints the real you
 Competitor topics (do NOT copy): TV sucks you in, vending machine pulls you in, elevator every floor, waiter "you too", phone in fridge → penguin,
 bathroom → airport, watering a goldfish, submarine Uber, dishwasher → goose judge, burrito microwave → space
+10 Wrap (2026-12-07 run): wrapped yourself instead of mom's present, mailman + cargo plane to North Pole, bite an elf, moose in Norway, knighted with a frozen fish, mom "I asked for a f*cking scarf" and wraps you again
+11 Self-checkout (2026-12-07 run): "unexpected item in the bagging area" = you for $3.99, grandma buys you, her fridge with eyes says "welcome back", she's a Mexico City wrestler, body slam vs taco man, Eiffel Tower, pigeon wants your receipt, mom "did you bag yourself again?"
