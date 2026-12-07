@@ -40,6 +40,9 @@ Never post to Instagram yourself; the user schedules the Reels.
 8. Final QA: contact sheet of the finished mp4 (every ~1.5 s). If a shot is broken, fix and re-render that range.
 
 ## 4. Deliver
+- ALWAYS: send both finished posting copies (`videoN.mp4`) and both covers to the user with the SendUserFile tool
+  (status "proactive"), and put each caption in your final message. This works even if the artifact tools below are missing.
+- IF the claude-artifacts tools (list_files, publish_files) are available: also add them to the download page.
 - Download page = artifact `57acf63a-4015-42e5-9ad7-ce08b8d3682d` (https://claude.ai/artifact/BpwYwQfNKQbkthNvqfHdLp).
   Call list_files, read index.html (read_file), add a section per video at the TOP (same markup as existing "Video N" sections:
   video, download button `dlN`, cover button, caption + copy button, and add the `dlN` click handler), then publish_files with
