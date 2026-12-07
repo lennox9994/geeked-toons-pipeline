@@ -17,6 +17,11 @@ Never post to Instagram yourself; the user schedules the Reels.
 - Use `/ig-viral` thinking: rank by outlier multiple, name the hook formula.
 
 ## 2. Pick 2 ideas (≈10 min)
+- MANDATORY (from real IG numbers in `data/ig_stats.md`: the fridge video got 32.6K, everything else 1.7–3.5K):
+  1. Hook = an everyday moment the viewer has ACTUALLY lived (losing the remote, eating all the advent chocolate, staring into the fridge).
+  2. A TALKING OBJECT SIDEKICK appears within ~10 s and stays for the whole story (like the cheese: has lines, reacts, comes along).
+  3. One escalation thread that builds with the sidekick, plus several wild location jumps.
+  4. 45–60 s long. In December prefer Christmas topics (Santa was the 2nd best reel).
 - Adapt the PATTERN of what is working (e.g. "a device pulls you in", relatable social cringe), never copy a competitor's story or hook line 1:1.
 - Read `README.md` rules and `data/feedback.md`. Avoid everything listed in `data/used_topics.md`.
 - Hook = everyday moment everyone knows; cold open = the most absurd image in second 1; wild location jumps every few seconds;
