@@ -137,3 +137,4 @@ shot(47.5,50.9,(t,l)=>{room();xmas.visible=true;pose(guy,t);sitPose(guy);place(g
 function RESET(t){tNow2=t;RESET0(t);xmas.visible=false;[rudolph,horse,...team,moose].forEach(d=>{d.position.set(0,-60,0);d.scale.setScalar(1);});sleigh.position.set(0,-60,0);bigSack.position.set(0,-60,0);gift.position.set(0,-60,0);vomit.forEach(v=>v.position.y=-60);snow.forEach(s=>s.position.y=-60);plate.position.set(0,-60,0);handCookie.position.y=-60;soot.forEach(s=>s.position.y=-60);bowl.position.set(0,-60,0);roofHole.forEach(r=>r.position.y=-60);
   smear.visible=false;adv.position.set(0,-60,0);d25door.rotation.y=0;d25glow.intensity=0;wrappers.forEach(w=>w.position.y=-60);sled.position.set(0,-60,0);ramp.position.set(0,-60,0);pineapple.position.set(0,-60,0);dolphin.position.set(0,-60,0);splashes.forEach(s=>s.position.y=-60);chocoDrips.forEach(d=>d.position.y=-60);}
 window.DBG=(s)=>eval(s);
+window.EXTRA_FACES=[{o:moose.userData.head,r:0.35}];

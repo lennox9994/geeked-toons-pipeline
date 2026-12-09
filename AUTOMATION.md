@@ -22,9 +22,17 @@ Never post to Instagram yourself; the user schedules the Reels.
   2. A TALKING OBJECT SIDEKICK appears within ~10 s and stays for the whole story (like the cheese: has lines, reacts, comes along).
   3. One escalation thread that builds with the sidekick, plus several wild location jumps.
   4. 45–60 s long. In December prefer Christmas topics (Santa was the 2nd best reel).
+  5. VARY THE STORY ARC (user feedback 2026-12-09, ~240 followers): the videos kept repeating "crying → running away → flying/travel
+     montage". Before writing, read the arcs of the last 4 videos in `data/used_topics.md` and pick a structurally DIFFERENT one, e.g.
+     time loop/reset, countdown, POV conversation with the sidekick, escalating misunderstanding, reverse reveal, one-location chaos,
+     game show/ranking/rating, fake tutorial, "rules" list told by the sidekick. No sob/crying beat, no run-away chase and no flying
+     montage as default beats. Also test new niches and hook types (not only "object comes alive"). Write the arc type into used_topics.md.
+  6. THE GUY'S GEEKED FACE IS THE STAR: include several face close-ups (red eyes, reactions) per video; captions, pop texts and HUD
+     cards must never cover a face (tools/build.py moves them automatically; still check in QA).
 - Adapt the PATTERN of what is working (e.g. "a device pulls you in", relatable social cringe), never copy a competitor's story or hook line 1:1.
 - Read `README.md` rules and `data/feedback.md`. Avoid everything listed in `data/used_topics.md`.
-- Hook = everyday moment everyone knows; cold open = the most absurd image in second 1; wild location jumps every few seconds;
+- Hook = everyday moment everyone knows; cold open = the most absurd image in second 1; surprising turns every few seconds
+  (location jumps are ONE option, not the default);
   a talking object/sidekick; parent callback; loop ending that echoes the hook; 45–65 s; final line "Follow, or …".
 - Score hook lines with `python3 .claude/skills/ig-reel/hookscore.py` (it under-rates the "You're so geeked" opener; use it to compare
   variants and put the punch on screen in second 1).
@@ -36,10 +44,12 @@ Never post to Instagram yourself; the user schedules the Reels.
    add only the new props you need. Define `RESET()`, `KEYSET`, `FOLLOW_A/FOLLOW_C`. See `part_santa.js` as the template.
 3. `python3 tools/build.py vNN.html scenes/part_living.js scenes/part_prev_lib.js scenes/vNN_name.js`
 4. QA BEFORE the full render: one frame per shot (`render2.js f f+1`), contact sheet, LOOK at it. Fix: camera inside a head/object,
-   HUD covering a face, characters out of frame/hidden, text overflowing the screen, empty frames. Repeat until clean.
+   caption/pop/HUD covering ANY face, characters out of frame/hidden, text overflowing the screen, empty frames. Repeat until clean.
 5. Full render: 4 parallel `render2.js` ranges. Mix with a copy of `tools/mix.py` (sound events at the right moments; music `sfx/music.mp3`,
    or `sfx/xmusic.mp3` in December). Post copy: H.264 High CRF 22, AAC 160k, `+faststart`.
-6. Cover: `node tools/thumbN.js` with a clear frame + 2 short lines (≤14 chars per line or it overflows) + small line.
+6. Cover: `node tools/thumbN.js` with a frame that is a CLOSE-UP OF THE GUY'S FACE (red geeked eyes clearly visible; the sidekick may be
+   next to him) + 2 short lines (≤14 chars per line or it overflows) + small line. The text sits at the bottom (y≥1300): pick a frame where
+   the face is in the upper/middle part so no text touches it. A cover without his face is NOT allowed (user feedback 2026-12-09).
 7. Caption: lowercase hook-y line + emoji + `#geeked #3danimation #animation #storytime #funny #relatable #fyp`
    (follow `/ig-caption` rules: the first 125 chars matter).
 8. Final QA: contact sheet of the finished mp4 (every ~1.5 s). If a shot is broken, fix and re-render that range.
